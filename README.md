@@ -112,13 +112,17 @@
 
 <div align="center">
   <img src="assets/connect-glitch.svg" width="95%" alt="Connect · Collaborate · Build · Say hello" />
+  <br /><br />
+  <a href="https://akshay-portfolio-lake-eight.vercel.app"><img src="assets/connect/portfolio.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://github.com/AkshayManojkp"><img src="assets/connect/github.svg" height="44" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/akshay-manoj-kp/"><img src="assets/connect/linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://bsky.app/profile/akshaymanoj.bsky.social"><img src="assets/connect/bluesky.svg" height="44" alt="Bluesky" /></a>
   <br />
-  <a href="mailto:akshaymanojkp@outlook.com"><img src="https://img.shields.io/badge/Email-EA580C?style=for-the-badge&logo=minutemailer&logoColor=white&labelColor=070b1f" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/akshay-manoj-kp/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070b1f" alt="LinkedIn" /></a>
-  <a href="https://bsky.app/profile/akshaymanoj.bsky.social"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white&labelColor=070b1f" alt="Bluesky" /></a>
-  <a href="https://www.instagram.com/akshaymanojkp/"><img src="https://img.shields.io/badge/Instagram-D2042D?style=for-the-badge&logo=instagram&logoColor=white&labelColor=070b1f" alt="Instagram" /></a>
-  <a href="https://akshay-portfolio-lake-eight.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00F5D4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=070b1f" alt="Portfolio" /></a>
-  <br />
+  <a href="mailto:akshaymanojkp@outlook.com"><img src="assets/connect/email.svg" height="44" alt="Email" /></a>
+  <img src="assets/connect/google-dev.svg" height="44" alt="Google Developers" />
+  <img src="assets/connect/facebook-developers.svg" height="44" alt="Facebook Developers" />
+  <a href="https://www.instagram.com/akshaymanojkp/"><img src="assets/connect/instagram.svg" height="44" alt="Instagram" /></a>
+  <br /><br />
   <sub>📍 Dubai, UAE · open to collaborations on AI products and useful tools</sub>
 </div>
 
