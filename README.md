@@ -5,7 +5,6 @@
 
   <br />
 
-  <a href="https://akshay-portfolio-lake-eight.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00F5D4?style=for-the-badge&logo=vercel&logoColor=white&labelColor=070b1f" alt="Portfolio" /></a>
   <a href="https://github.com/AkshayManojkp?tab=followers"><img src="https://img.shields.io/github/followers/AkshayManojkp?style=for-the-badge&label=FOLLOWERS&color=A78BFA&labelColor=070b1f" alt="GitHub followers" /></a>
   <a href="https://github.com/AkshayManojkp?tab=repositories"><img src="https://img.shields.io/github/stars/AkshayManojkp?affiliations=OWNER&style=for-the-badge&color=FACC15&labelColor=070b1f&label=STARS" alt="GitHub stars" /></a>
 </div>
@@ -75,13 +74,6 @@
   <img src="https://img.shields.io/badge/🛠️_TECH-ARSENAL-070b1f?style=for-the-badge&labelColor=070b1f&color=A78BFA" alt="Tech arsenal" />
   <br /><br />
   <img src="assets/scattered-stack.svg" width="100%" alt="Tech stack" />
-  <br /><br />
-  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=ffffff" alt="Next.js" /></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=ffffff" alt="TypeScript" /></a>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind%20CSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=ffffff" alt="Tailwind CSS" /></a>
-  <a href="https://motion.dev/"><img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=ffffff" alt="Framer Motion" /></a>
-  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Vercel" /></a>
-  <a href="https://www.deepseek.com/"><img src="https://img.shields.io/badge/DeepSeek-0A0F1E?style=for-the-badge&logo=deepseek&logoColor=4D6BFE" alt="DeepSeek" /></a>
 </div>
 
 <br />
